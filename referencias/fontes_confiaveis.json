@@ -1,0 +1,94 @@
+{
+  "sobre": "Veículos que bastam para marcar uma afirmação como confirmada quando a fonte primária (estudo, órgão oficial, release) não for achada. Revista científica relevante e órgão oficial também valem. Fora da lista: procurar o estudo ou um veículo da lista; não achou, fica como sem fonte confirmada.",
+  "veiculos": {
+    "saude_e_ciencia": [
+      "statnews.com",
+      "endpoints.news",
+      "fiercebiotech.com",
+      "fiercepharma.com",
+      "fiercehealthcare.com",
+      "medscape.com",
+      "sciencedaily.com",
+      "medicalxpress.com",
+      "eurekalert.org",
+      "news-medical.net",
+      "newscientist.com",
+      "scientificamerican.com",
+      "drauziovarella.uol.com.br",
+      "medicinasa.com.br"
+    ],
+    "brasil": [
+      "g1.globo.com",
+      "oglobo.globo.com",
+      "valor.globo.com",
+      "folha.uol.com.br",
+      "estadao.com.br",
+      "agenciabrasil.ebc.com.br",
+      "agencia.fapesp.br",
+      "revistapesquisa.fapesp.br",
+      "jornal.usp.br",
+      "nexojornal.com.br",
+      "bbc.com",
+      "braziljournal.com",
+      "exame.com",
+      "veja.abril.com.br",
+      "saude.abril.com.br",
+      "super.abril.com.br"
+    ],
+    "internacional": [
+      "reuters.com",
+      "apnews.com",
+      "bbc.co.uk",
+      "nytimes.com",
+      "theguardian.com",
+      "washingtonpost.com",
+      "bloomberg.com",
+      "ft.com",
+      "wsj.com",
+      "economist.com"
+    ],
+    "negocios_de_saude": [
+      "techcrunch.com",
+      "medcitynews.com",
+      "biopharmadive.com",
+      "labiotech.eu",
+      "futurodasaude.com.br",
+      "saudebusiness.com",
+      "neofeed.com.br",
+      "startupi.com.br",
+      "startups.com.br",
+      "glossy.co",
+      "sifted.eu",
+      "fastcompany.com"
+    ]
+  },
+  "nao_bastam": [
+    "boaforma.abril.com.br",
+    "menshealth.com",
+    "womenshealthmag.com",
+    "healthline.com",
+    "sportlife.com.br",
+    "metropoles.com"
+  ],
+  "anuncio_de_empresa": {
+    "dominios": [
+      "prnewswire.com",
+      "businesswire.com",
+      "globenewswire.com"
+    ],
+    "regra": "Release ou site oficial da empresa vale para o fato do anúncio (lançou, captou, comprou, abriu capital). O que a empresa promete vai como \"a empresa diz\", nunca como fato."
+  },
+  "orgaos_oficiais_exemplos": [
+    "gov.br/saude",
+    "gov.br/anvisa",
+    "portal.cfm.org.br",
+    "who.int",
+    "fda.gov",
+    "ema.europa.eu",
+    "cdc.gov",
+    "nih.gov",
+    "ods.od.nih.gov",
+    "inca.gov.br",
+    "fiocruz.br"
+  ]
+}
